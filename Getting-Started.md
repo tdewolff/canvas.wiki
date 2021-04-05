@@ -36,17 +36,22 @@ func main() {
     ctx := canvas.NewContext(c)
 
     // Create a triangle path from an SVG path and draw it to the canvas
-    triangle := canvas.ParseSVG("L60 0L30 60z")
+    triangle, err := canvas.ParseSVG("L60 0L30 60z")
+    if err != nil {
+        panic(err)
+    }
     ctx.DrawPath(20, 20, triangle)
 
     // Rasterize the canvas and write to a PNG file with 3.2 dots-per-mm (320x320 px)
-    c.WriteFile("project.png", rasterizer.PNGWriter(3.2))
+    c.WriteFile("getting-started.png", rasterizer.PNGWriter(3.2))
 }
 ```
 
 ## Run
-We run the basic template which will output a file `project.png`.
+We run the basic template which will output a file `getting-started.png`.
 
 ```bash
 go run main.go
 ```
+
+![Triangle](https://raw.githubusercontent.com/tdewolff/canvas/master/docs/getting-started.png)
