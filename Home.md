@@ -1,6 +1,7 @@
-This is the canvas user guide, a collection of resources that documents the various features of canvas.
+This is the canvas user guide, a collection of resources that documents the various features of canvas. Also see **[API documentation](https://pkg.go.dev/github.com/tdewolff/canvas?tab=doc)** for a more technical overview.
 
 ## Tutorials
+- [Getting Started](https://github.com/tdewolff/canvas/wiki/Getting-Started)
 
 ## Other
-- https://github.com/tdewolff/canvas/wiki/Planning-&-Status
+- [Planning & Status](https://github.com/tdewolff/canvas/wiki/Planning-&-Status)
