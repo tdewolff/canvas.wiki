@@ -54,4 +54,4 @@ We run the basic template which will output a file `getting-started.png`.
 go run main.go
 ```
 
-![Triangle](https://raw.githubusercontent.com/tdewolff/canvas/master/docs/getting-started.png)
+![Triangle](https://raw.githubusercontent.com/tdewolff/canvas/master/resources/docs/getting-started.png)
