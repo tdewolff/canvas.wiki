@@ -2,6 +2,10 @@ This is the canvas user guide, a collection of resources that documents the vari
 
 ### Guides
 - [Getting Started](https://github.com/tdewolff/canvas/wiki/Getting-Started)
+- [Canvas & Context](https://github.com/tdewolff/canvas/wiki/Canvas-&-Context)
+- [Paths](https://github.com/tdewolff/canvas/wiki/Paths)
+- [Fonts & Text](https://github.com/tdewolff/canvas/wiki/Fonts-&-Text)
+- [Images](https://github.com/tdewolff/canvas/wiki/Images)
 
 ### Other
 - [Planning & Status](https://github.com/tdewolff/canvas/wiki/Planning-&-Status)
