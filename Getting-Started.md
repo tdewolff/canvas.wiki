@@ -40,6 +40,7 @@ func main() {
     if err != nil {
         panic(err)
     }
+    ctx.SetFillColor(canvas.Mediumseagreen)
     ctx.DrawPath(20, 20, triangle)
 
     // Rasterize the canvas and write to a PNG file with 3.2 dots-per-mm (320x320 px)
