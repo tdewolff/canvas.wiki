@@ -25,7 +25,7 @@ package main
 
 import (
     "github.com/tdewolff/canvas"
-    "github.com/tdewolff/canvas/rasterizer"
+    "github.com/tdewolff/canvas/renderers/rasterizer"
 )
 
 func main() {
