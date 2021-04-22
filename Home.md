@@ -9,4 +9,4 @@ This is the canvas user guide, a collection of resources that documents the vari
 - [Images](https://github.com/tdewolff/canvas/wiki/Images)
 
 ### Other
-- [Planning & Status](https://github.com/tdewolff/canvas/wiki/Planning-&-Status)
+- [Planning](https://github.com/tdewolff/canvas/wiki/Planning)
