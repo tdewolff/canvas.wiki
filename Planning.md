@@ -32,21 +32,6 @@ Features that are planned to be implemented in the future, with important issues
 * Generate TeX-like formulas in pure Go, use OpenType math font such as STIX or TeX Gyre
 
 ## Status
-### Targets
-| Feature | Image | SVG | PDF | EPS | WASM Canvas | OpenGL |
-| ------- | ----- | --- | --- | --- | ----------------- | ------ |
-| Draw path fill | yes | yes | yes | yes | yes | no |
-| Draw path stroke | yes | yes | yes | no | yes | no |
-| Draw path dash | yes | yes | yes | no | yes | no |
-| Embed fonts | | yes | yes | no | no | no |
-| Draw text | path | yes | yes | path | path | path |
-| Draw image | yes | yes | yes | no | yes | no |
-| EvenOdd fill rule | no | yes | yes | no | no | no |
-
-* EPS does not support transparency
-* PDF and EPS do not support line joins for last and first dash for closed dashed path
-* OpenGL proper tessellation is missing
-
 ### Path
 | Command | Flatten | Stroke | Length | SplitAt |
 | ------- | ------- | ------ | ------ | ------- |
