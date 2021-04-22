@@ -26,13 +26,13 @@ f, err := os.Create("output.pdf")
 if err != nil {
     panic(err)
 }
+defer f.Close()
 
 pdf := pdf.New(f, c.W, c.H)
+defer pdf.Close()
+
 pdf.SetCompression(false)
 c.Render(pdf)
-if err := pdf.Close(); err != nil {
-    panic(err)
-}
 ```
 
 ## Context
@@ -98,3 +98,35 @@ DrawImage(x, y float64, img image.Image, dpmm float64)
 ```
 
 ### Example usage of contexts
+```go
+f, err := os.Create("output.pdf")
+if err != nil {
+    panic(err)
+}
+defer f.Close()
+
+// Create a PDF renderer
+pdf := pdf.New(f, 100, 100)
+defer pdf.Close()
+
+// Setup a context around the renderer
+ctx := canvas.NewContext(pdf)
+
+// Set style
+ctx.SetFillColor(canvas.Lightblue)
+ctx.SetStrokeColor(canvas.Blue)
+ctx.SetStrokeWidth(0.5)
+ctx.SetDashes(0.0, 2.0, 1.0)  // dash of 2mm and gap of 1mm, starting at offset 0mm in the path
+
+// Construct path
+ctx.MoveTo(10, 50)
+ctx.LineTo(30, 80)
+ctx.QuadTo(60, 80, 90, 50)
+ctx.Close()
+
+// Fill and stroke the path
+ctx.FillStroke()
+
+// Draw an image
+ctx.DrawImage(30, 10, img, canvas.DPI(96.0))
+```
