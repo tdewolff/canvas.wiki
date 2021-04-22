@@ -2,6 +2,6 @@
 
 ![Path operators](https://raw.githubusercontent.com/tdewolff/canvas/master/resources/docs/paths/paths.png)
 
-## Stroke joiners
+## Stroke caps and joins
 
-![Stroke joiners](https://raw.githubusercontent.com/tdewolff/canvas/master/resources/docs/stroke/stroke.png)
+![Stroke caps and joins](https://raw.githubusercontent.com/tdewolff/canvas/master/resources/docs/stroke/stroke.png)
