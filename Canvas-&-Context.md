@@ -33,6 +33,7 @@ c.Render(pdf)
 if err := pdf.Close(); err != nil {
     panic(err)
 }
+```
 
 ## Context
 Besides implementing the `Renderer` interface as well, it provides functions for path construction too (see [Paths](https://github.com/tdewolff/canvas/wiki/Paths)). The context keeps a rendering state, including draw style (fill color, stroke color, stroke width, stroke capper, stroke joiner, dash dashes, fill rule), a view, and a coordinate view. We can change the drawing style using the following functions:
