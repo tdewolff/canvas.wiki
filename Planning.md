@@ -1,4 +1,4 @@
-Features that are planned to be implemented in the future, with important issues in bold. Also see the TODOs in the code.
+Features that are planned to be implemented in the future, with important issues in bold. Also see the TODOs in the code, and see https://github.com/tdewolff/canvas/issues/74.
 
 ### General
 
