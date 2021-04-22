@@ -9,13 +9,13 @@ RenderImage(img image.Image, m Matrix)
 
 Currently the following renderers are implemented:
 
-- Rasterizer (PNG, JPG, GIF, TIFF, ...): `"github.com/tdewolff/canvas/renderers/rasterizer".Rasterizer`
-- PDF (portable document format): `"github.com/tdewolff/canvas/renderers/pdf".PDF`
-- SVG (scalable vector graphics): `"github.com/tdewolff/canvas/renderers/svg".SVG`
-- EPS (encapsulated PostScript): `"github.com/tdewolff/canvas/renderers/eps".EPS`
-- TeX/PGF: `"github.com/tdewolff/canvas/renderers/tex".TeX`
-- HTMLCanvas (WASM): `"github.com/tdewolff/canvas/renderers/htmlcanvas".HTMLCanvas`
-- OpenGL (work in progress): `"github.com/tdewolff/canvas/renderers/opengl".OpenGL`
+- Rasterizer (PNG, JPG, GIF, TIFF, ...)
+- PDF (portable document format)
+- SVG (scalable vector graphics)
+- EPS (encapsulated PostScript)
+- TeX/PGF
+- HTMLCanvas (WASM)
+- OpenGL (work in progress)
 
 ## Status
 | Feature | Raster | SVG | PDF | EPS | HTMLCanvas | OpenGL |
