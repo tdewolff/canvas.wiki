@@ -15,7 +15,7 @@ Currently the following renderers are implemented:
 - EPS (encapsulated PostScript)
 - TeX/PGF
 - HTMLCanvas (WASM)
-- OpenGL (work in progress)
+- OpenGL
 
 ## Status
 | Feature | Raster | SVG | PDF | EPS | HTMLCanvas | OpenGL |
@@ -30,4 +30,4 @@ Currently the following renderers are implemented:
 
 * EPS does not support transparency
 * PDF and EPS do not support line joins for last and first dash for closed dashed path
-* OpenGL proper tessellation is missing
+* OpenGL is really just a rasterizer to an OpenGL texture
