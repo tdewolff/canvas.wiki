@@ -19,7 +19,7 @@ Currently the following renderers are implemented:
 - Gio (http://gioui.org/)
 
 ## Status
-| Native Feature | Raster | SVG | PDF | EPS | HTMLCanvas | OpenGL | Gio |
+| Native Feature | Raster | SVG | PDF | EPS | WASM | OpenGL | Gio |
 | -------------- | ------ | --- | --- | --- | ---------- | ------ | --- |
 | Draw path fill | yes | yes | yes | yes | yes | - | - |
 | Draw path stroke | yes | yes | yes | no | yes | - | - |
