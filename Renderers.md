@@ -21,11 +21,11 @@ Currently the following renderers are implemented:
 ## Status
 | Native Feature | Raster | SVG | PDF | EPS | WASM | OpenGL | Gio |
 | -------------- | ------ | --- | --- | --- | ---------- | ------ | --- |
-| Draw path fill | yes | yes | yes | yes | yes | - | yes |
-| Draw path stroke | yes | yes | yes | no | yes | - | - |
-| Draw path dash | yes | yes | yes | no | yes | - | - |
-| Embed fonts | | yes | yes | no | no | - | - |
-| Draw text | - | yes | yes | no | no | - | - |
+| Draw path fill | yes | yes | yes | yes | yes | | yes |
+| Draw path stroke | yes | yes | yes | no | yes | | |
+| Draw path dash | yes | yes | yes | no | yes | | |
+| Embed fonts | | yes | yes | no | no | | |
+| Draw text | | yes | yes | no | no | | |
 | Draw image | yes | yes | yes | no | yes | yes | yes |
 | EvenOdd fill rule | no | yes | yes | no | no | no | no |
 
