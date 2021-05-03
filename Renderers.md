@@ -16,17 +16,18 @@ Currently the following renderers are implemented:
 - TeX/PGF
 - HTMLCanvas (WASM)
 - OpenGL
+- Gio (http://gioui.org/)
 
 ## Status
-| Feature | Raster | SVG | PDF | EPS | HTMLCanvas | OpenGL |
-| ------- | ----- | --- | --- | --- | ----------------- | ------ |
-| Draw path fill | yes | yes | yes | yes | yes | no |
-| Draw path stroke | yes | yes | yes | no | yes | no |
-| Draw path dash | yes | yes | yes | no | yes | no |
-| Embed fonts | | yes | yes | no | no | no |
-| Draw text | path | yes | yes | path | path | path |
-| Draw image | yes | yes | yes | no | yes | no |
-| EvenOdd fill rule | no | yes | yes | no | no | no |
+| Native Feature | Raster | SVG | PDF | EPS | HTMLCanvas | OpenGL | Gio |
+| -------------- | ------ | --- | --- | --- | ---------- | ------ | --- |
+| Draw path fill | yes | yes | yes | yes | yes | - | - |
+| Draw path stroke | yes | yes | yes | no | yes | - | - |
+| Draw path dash | yes | yes | yes | no | yes | - | - |
+| Embed fonts | | yes | yes | no | no | - | - |
+| Draw text | - | yes | yes | no | no | - | - |
+| Draw image | yes | yes | yes | no | yes | yes | yes |
+| EvenOdd fill rule | no | yes | yes | no | no | no | no |
 
 * EPS does not support transparency
 * PDF and EPS do not support line joins for last and first dash for closed dashed path
