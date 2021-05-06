@@ -11,11 +11,11 @@ Features that are planned to be implemented in the future, with important issues
 ### Fonts & Text
 
 * ~~**Compressing fonts and embedding only used characters**~~
-* **Use ligature and OS/2 tables**
+* ~~**Use ligature and OS/2 tables**~~
 * ~~Support EOT font format~~
 * Font embedding for EPS
 * Support font hinting (for the rasterizer)?
-* Join font decorations in text so that underline is continuous with e.g. superscript parts
+* ~~Join font decorations in text so that underline is continuous with e.g. superscript parts~~
 
 ### Paths
 
@@ -29,4 +29,4 @@ Features that are planned to be implemented in the future, with important issues
 
 * Support fill gradients and patterns (hard)
 * Load in PDF, SVG and EPS and turn to paths/text
-* Generate TeX-like formulas in pure Go, use OpenType math font such as STIX or TeX Gyre
+* ~~Generate TeX-like formulas in pure Go, use OpenType math font such as STIX or TeX Gyre~~
