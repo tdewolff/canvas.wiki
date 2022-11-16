@@ -51,6 +51,81 @@ rt.WriteString("Lorem ")
 rt.SetFace(face2)
 rt.WriteString("ipsum")
 
-// Convert to a text object and render
-ctx.DrawText(10, 10, rt.ToText(100, 80, canvas.Left, canvas.Right, 0.0, 0.0))
+// Convert to a text object with:
+//   width=100, height=80
+//   halign=Left, valign=Right
+//   indent=0.0, lineStretch=0.0
+text := rt.ToText(100, 80, canvas.Left, canvas.Right, 0.0, 0.0)
+
+// Draw at (10,90) as top-left corner
+ctx.DrawText(10, 90, text)
 ```
+
+### Images and paths between text
+You can embed images and paths within a text object. Actually, you can embed another `Canvas` which may contains any number of paths, images, or even other text objects.
+
+```go
+// Add blue triangle to text
+p := &canvas.Path{}
+p.LineTo(2.0, 0.0)
+p.LineTo(1.0, 3.0)
+p.Close()
+rt.AddPath(p, canvas.Blue)
+```
+
+```go
+// Add image to text
+lenna, err := os.Open("../resources/lenna.png")
+if err != nil {
+    panic(err)
+}
+img, err := png.Decode(lenna)
+if err != nil {
+    panic(err)
+}
+rt.AddImage(img, canvas.DPMM(100.0))
+```
+
+```go
+// Add a Canvas object to text
+c := canvas.New(2.0, 2.0)
+ctx := canvas.NewContext(c)
+
+lenna, err := os.Open("../resources/lenna.png")
+if err != nil {
+    panic(err)
+}
+img, err := png.Decode(lenna)
+if err != nil {
+    panic(err)
+}
+ctx.DrawImage(0.1, 0.1, img, canvas.DPMM(100.0))
+
+ctx.SetFillColor(canvas.White)
+ctx.SetStrokeColor(canvas.Red)
+ctx.SetStrokeWidth(0.1)
+ctx.LineTo(2.0, 0.0)
+ctx.LineTo(1.0, 3.0)
+ctx.Close()
+ctx.FillStroke()
+
+// Add Canvas and specify vertical alignment (Baseline, FontTop, FontMiddle, FontBottom)
+rt.AddCanvas(c, canvas.FontMiddle) 
+```
+
+### CJK and vertical text
+All scripts including vertical scripts such as CJK are naturally supported. By default the `HorizontalTB` writing mode is used, that formats lines horizontally from top to bottom. We can set the writing mode as:
+
+```go
+// Set writing mode, can be: HorizontalTB, VerticalLR, VerticalRL
+rt.SetWritingMode(canvas.VerticalLR)
+```
+
+Vertical scripts (e.g. CJK) can be mixed with horizontal scripts (e.g. Latin). By default the horizontal script is rotated 90 degrees clockwise, but we can also format the characters individually upright:
+
+```go
+// Set text orientation, can be: Natural, Upright
+rt.SetTextOrientation(canvas.Upright)
+```
+
+![Text](https://raw.githubusercontent.com/tdewolff/canvas/master/resources/docs/text/cjk.png)
