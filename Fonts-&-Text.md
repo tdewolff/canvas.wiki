@@ -68,7 +68,7 @@ You can embed images and paths within a text object. Actually, you can embed ano
 // Add blue triangle to text
 p := &canvas.Path{}
 p.LineTo(2.0, 0.0)
-p.LineTo(1.0, 3.0)
+p.LineTo(1.0, 2.0)
 p.Close()
 rt.AddPath(p, canvas.Blue)
 ```
@@ -83,7 +83,7 @@ img, err := png.Decode(lenna)
 if err != nil {
     panic(err)
 }
-rt.AddImage(img, canvas.DPMM(100.0))
+rt.AddImage(img, canvas.DPMM(200.0))
 ```
 
 ```go
@@ -99,19 +99,21 @@ img, err := png.Decode(lenna)
 if err != nil {
     panic(err)
 }
-ctx.DrawImage(0.1, 0.1, img, canvas.DPMM(100.0))
+ctx.DrawImage(0.1, 0.1, img, canvas.DPMM(200.0))
 
 ctx.SetFillColor(canvas.White)
 ctx.SetStrokeColor(canvas.Red)
 ctx.SetStrokeWidth(0.1)
 ctx.LineTo(2.0, 0.0)
-ctx.LineTo(1.0, 3.0)
+ctx.LineTo(1.0, 2.0)
 ctx.Close()
 ctx.FillStroke()
 
 // Add Canvas and specify vertical alignment (Baseline, FontTop, FontMiddle, FontBottom)
-rt.AddCanvas(c, canvas.FontMiddle) 
+rt.AddCanvas(c, canvas.FontMiddle)
 ```
+
+![Text](https://raw.githubusercontent.com/tdewolff/canvas/master/resources/docs/text/obj.png)
 
 ### CJK and vertical text
 All scripts including vertical scripts such as CJK are naturally supported. By default the `HorizontalTB` writing mode is used, that formats lines horizontally from top to bottom. We can set the writing mode as:
