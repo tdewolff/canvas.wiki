@@ -18,21 +18,13 @@ c.SetZIndex(-10)
 c.Fit(5.0)
 
 // Write to multiple renderers: a PNG renderer at 96 DPI and an SVG renderer
-c.WriteFile("output.png", rasterizer.PNGWriter(canvas.DPI(96.0)))
-c.WriteFile("output.svg", svg.Writer)
+renderers.Write("output.png", c, canvas.DPI(96.0))
+renderers.Write("output.svg", c)
 
 // Or to specify additional renderer settings
-f, err := os.Create("output.pdf")
-if err != nil {
-    panic(err)
-}
-defer f.Close()
-
-pdf := pdf.New(f, c.W, c.H)
-defer pdf.Close()
-
-pdf.SetCompression(false)
-c.Render(pdf)
+renderers.Write("output.pdf", c, &pdf.Options{
+    Compress: false,
+})
 ```
 
 ## Context
@@ -94,7 +86,7 @@ Finally, to draw path/text/image objects, we can use:
 ```go
 DrawPath(x, y float64, paths ...*Path)
 DrawText(x, y float64, texts ...*Text)
-DrawImage(x, y float64, img image.Image, dpmm float64)
+DrawImage(x, y float64, img image.Image, resolution Resolution)
 ```
 
 ### Example usage of contexts
