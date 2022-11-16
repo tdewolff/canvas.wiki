@@ -14,7 +14,7 @@ if err != nil {
 }
 
 // Draw the image at coordinates (10,10) with a resolution of 30 px/mm
-c.DrawImage(10, 10, img, 30.0)
+c.DrawImage(10, 10, img, canvas.DPMM(30.0))
 ```
 
 For some renderers the original image data is required (such as for SVG), in which case it is inefficient to decode the image and then re-encode it in the renderer. For this reason you can load images instead using:
@@ -33,5 +33,5 @@ if err != nil {
 }
 
 // Draw the image at coordinates (10,10) with a resolution of 30 px/mm
-c.DrawImage(10, 10, img, 30.0)
+c.DrawImage(10, 10, img, canvas.DPMM(30.0))
 ```
