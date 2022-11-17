@@ -70,7 +70,7 @@ p := &canvas.Path{}
 p.LineTo(2.0, 0.0)
 p.LineTo(1.0, 2.0)
 p.Close()
-rt.AddPath(p, canvas.Blue)
+rt.AddPath(p, canvas.Blue, canvas.Baseline)
 ```
 
 ```go
@@ -83,7 +83,7 @@ img, err := png.Decode(lenna)
 if err != nil {
     panic(err)
 }
-rt.AddImage(img, canvas.DPMM(200.0))
+rt.AddImage(img, canvas.DPMM(200.0), canvas.Baseline)
 ```
 
 ```go
