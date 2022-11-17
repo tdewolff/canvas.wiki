@@ -86,7 +86,7 @@ rt.AddImage(img, canvas.DPMM(200.0), canvas.Baseline)
 
 
 // Add formula to text
-rt.AddLaTeX("\\sum_{i=0}^N f_i", 10.0, canvas.STIXFonts)
+rt.AddLaTeX("x = \\frac{1}{2}", 10.0, canvas.LatinModernFonts)
 ```
 
 ![Text](https://raw.githubusercontent.com/tdewolff/canvas/master/resources/docs/text/obj.png)
