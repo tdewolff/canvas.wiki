@@ -61,7 +61,7 @@ text := rt.ToText(100, 80, canvas.Left, canvas.Right, 0.0, 0.0)
 ctx.DrawText(10, 90, text)
 ```
 
-### Images and paths between text
+### Images, paths, and formulas between text
 You can embed images and paths within a text object. Actually, you can embed another `Canvas` which may contains any number of paths, images, or even other text objects.
 
 ```go
@@ -71,9 +71,8 @@ p.LineTo(2.0, 0.0)
 p.LineTo(1.0, 2.0)
 p.Close()
 rt.AddPath(p, canvas.Blue, canvas.Baseline)
-```
 
-```go
+
 // Add image to text
 lenna, err := os.Open("../resources/lenna.png")
 if err != nil {
@@ -84,33 +83,10 @@ if err != nil {
     panic(err)
 }
 rt.AddImage(img, canvas.DPMM(200.0), canvas.Baseline)
-```
 
-```go
-// Add a Canvas object to text
-c := canvas.New(2.0, 2.0)
-ctx := canvas.NewContext(c)
 
-lenna, err := os.Open("../resources/lenna.png")
-if err != nil {
-    panic(err)
-}
-img, err := png.Decode(lenna)
-if err != nil {
-    panic(err)
-}
-ctx.DrawImage(0.1, 0.1, img, canvas.DPMM(200.0))
-
-ctx.SetFillColor(canvas.White)
-ctx.SetStrokeColor(canvas.Red)
-ctx.SetStrokeWidth(0.1)
-ctx.LineTo(2.0, 0.0)
-ctx.LineTo(1.0, 2.0)
-ctx.Close()
-ctx.FillStroke()
-
-// Add Canvas and specify vertical alignment (Baseline, FontTop, FontMiddle, FontBottom)
-rt.AddCanvas(c, canvas.FontMiddle)
+// Add formula to text
+rt.AddLaTeX("\\sum_{i=0}^N f_i", 10.0, canvas.STIXFonts)
 ```
 
 ![Text](https://raw.githubusercontent.com/tdewolff/canvas/master/resources/docs/text/obj.png)
