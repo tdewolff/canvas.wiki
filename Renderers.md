@@ -17,6 +17,7 @@ Currently the following renderers are implemented:
 - HTMLCanvas (WASM)
 - OpenGL
 - Gio (http://gioui.org/)
+- Fyne (https://fyne.io/)
 
 ## Status
 | Native Feature | Raster | SVG | PDF | EPS | WASM | OpenGL | Gio |
