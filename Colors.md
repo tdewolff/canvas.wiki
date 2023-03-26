@@ -1,0 +1,1 @@
+![Colors](https://github.com/tdewolff/canvas/raw/master/resources/docs/colors/colors.png)
