@@ -7,6 +7,7 @@ This is the canvas user guide, a collection of resources that documents the vari
 - [Paths](https://github.com/tdewolff/canvas/wiki/Paths)
 - [Fonts & Text](https://github.com/tdewolff/canvas/wiki/Fonts-&-Text)
 - [Images](https://github.com/tdewolff/canvas/wiki/Images)
+- [Colors](https://github.com/tdewolff/canvas/wiki/Colors)
 - [Build Tags](https://github.com/tdewolff/canvas/wiki/Build-Tags)
 
 ### Other
