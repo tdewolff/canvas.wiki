@@ -9,7 +9,7 @@ This is the canvas user guide, a collection of resources that documents the vari
   - [Fonts & Text](https://github.com/tdewolff/canvas/wiki/Fonts-&-Text)
   - [Images](https://github.com/tdewolff/canvas/wiki/Images)
 - Paint
-  - [Colors & Gradients](https://github.com/tdewolff/canvas/wiki/Colors)
+  - [Colors & Gradients](https://github.com/tdewolff/canvas/wiki/Colors-&-Gradients)
   - [Patterns](https://github.com/tdewolff/canvas/wiki/Patterns)
 
 ### Other
