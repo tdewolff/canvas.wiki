@@ -4,11 +4,14 @@ This is the canvas user guide, a collection of resources that documents the vari
 - [Getting Started](https://github.com/tdewolff/canvas/wiki/Getting-Started)
 - [Canvas & Context](https://github.com/tdewolff/canvas/wiki/Canvas-&-Context)
 - [Renderers](https://github.com/tdewolff/canvas/wiki/Renderers)
-- [Paths](https://github.com/tdewolff/canvas/wiki/Paths)
-- [Fonts & Text](https://github.com/tdewolff/canvas/wiki/Fonts-&-Text)
-- [Images](https://github.com/tdewolff/canvas/wiki/Images)
-- [Colors](https://github.com/tdewolff/canvas/wiki/Colors)
-- [Build Tags](https://github.com/tdewolff/canvas/wiki/Build-Tags)
+- Objects
+  - [Paths](https://github.com/tdewolff/canvas/wiki/Paths)
+  - [Fonts & Text](https://github.com/tdewolff/canvas/wiki/Fonts-&-Text)
+  - [Images](https://github.com/tdewolff/canvas/wiki/Images)
+- Paint
+  - [Colors](https://github.com/tdewolff/canvas/wiki/Colors)
+  - [Patterns](https://github.com/tdewolff/canvas/wiki/Patterns)
 
 ### Other
+- [Build Tags](https://github.com/tdewolff/canvas/wiki/Build-Tags)
 - [Planning](https://github.com/tdewolff/canvas/wiki/Planning)
