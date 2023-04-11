@@ -31,8 +31,14 @@ renderers.Write("output.pdf", c, &pdf.Options{
 Besides implementing the `Renderer` interface as well, it provides functions for path construction too (see [Paths](https://github.com/tdewolff/canvas/wiki/Paths)). The context keeps a rendering state, including draw style (fill color, stroke color, stroke width, stroke capper, stroke joiner, dash dashes, fill rule), a view, and a coordinate view. We can change the drawing style using the following functions:
 
 ```go
+SetFill(ipaint interface{}) // accepts color, gradient, or pattern
 SetFillColor(col color.Color)
+SetFillGradient(gradient Gradient)
+SetFillPattern(pattern Pattern)
+SetStroke(ipaint interface{}) // accepts color, gradient, or pattern
 SetStrokeColor(col color.Color)
+SetStrokeGradient(gradient Gradient)
+SetStrokePattern(pattern Pattern)
 SetStrokeWidth(width float64)
 SetStrokeCapper(capper Capper)
 SetStrokeJoiner(joiner Joiner)
@@ -87,6 +93,7 @@ Finally, to draw path/text/image objects, we can use:
 DrawPath(x, y float64, paths ...*Path)
 DrawText(x, y float64, texts ...*Text)
 DrawImage(x, y float64, img image.Image, resolution Resolution)
+FitImage(img image.Image, rect Rect, fit ImageFit) // draw image in rect
 ```
 
 ### Example usage of contexts
