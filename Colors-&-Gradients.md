@@ -1,22 +1,17 @@
-Colors use the `color.RGBA` type internally, and can be set as filling and stroking paint:
-
-```go
-SetFillColor(col color.Color)
-SetStrokeColor(col color.Color)
-```
-
-or as `color.Color` to the following convenience functions which accept any type of paint (colors, gradients, patterns, and `canvas.Paint` directly):
-
-```go
-SetFill(ipaint interface{})
-SetStroke(ipaint interface{})
-```
-
-You can create colors using `RGBA` or `Hex`:
+Colors use the `color.RGBA` type internally and can be created by:
 
 ```go
 red := canvas.RGBA(255,0,0,0.0)
 blue := canvas.Hex("#00ff00")
+```
+
+You can set a color as filling and stroking paint using the following functions on `Context`:
+
+```go
+SetFill(ipaint interface{})
+SetFillColor(col color.Color)
+SetStroke(ipaint interface{})
+SetStrokeColor(col color.Color)
 ```
 
 ## Gradients
