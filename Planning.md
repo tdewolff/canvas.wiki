@@ -24,9 +24,8 @@ Features that are planned to be implemented in the future, with important issues
 * Simplify polygons using the Ramer-Douglas-Peucker algorithm
 * Intersection function between line, Bézier and ellipse and between themselves (for path merge, overlap/mask, clipping, etc.)
 * Implement Bentley-Ottmann algorithm to find all line intersections (clipping)
+* Support fill gradients and patterns (WIP: can fill gradients and hatch patterns, working on more complex patterns)
+* Load in PDF, SVG and EPS and turn to paths/text (WIP: can parse and load SVG as Canvas)
 
 ### Far future
-
-* Support fill gradients and patterns (hard)
-* Load in PDF, SVG and EPS and turn to paths/text
 * ~~Generate TeX-like formulas in pure Go, use OpenType math font such as STIX or TeX Gyre~~
