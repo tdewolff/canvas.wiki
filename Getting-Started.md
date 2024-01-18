@@ -2,18 +2,13 @@
 - Git: https://git-scm.com/
 - Go (at least v1.13): https://golang.org/doc/install
 
-If you need advanced script support for text rendering (such as Arabic, Hebrew, Asian languages, ...) you will also need:
-- HarfBuzz: https://harfbuzz.github.io/install-harfbuzz.html
-- FriBidi: https://github.com/fribidi/fribidi
-
 ## Create project
 Create a new project that will be using the canvas library:
 
 ```bash
 mkdir project
 cd project
-export GO111MODULE=on
-go mod init main
+go mod init
 go get -u github.com/tdewolff/canvas
 ```
 
@@ -24,8 +19,8 @@ Create `main.go` with the following contents:
 package main
 
 import (
-	"[github.com/tdewolff/canvas](http://github.com/tdewolff/canvas)"
-	"[github.com/tdewolff/canvas/renderers](http://github.com/tdewolff/canvas/renderers)"
+	"github.com/tdewolff/canvas"
+	"github.com/tdewolff/canvas/renderers"
 )
 
 func main() {
