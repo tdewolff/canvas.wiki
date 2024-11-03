@@ -7,7 +7,7 @@ Path boolean operations are supported using a modified Bentley-Ottmann algorithm
 
 For now, the implementation only supports flattened paths (it will flatten automatically) but in a future it will support for paths with circular/elliptical arcs. Supporting Béziers is non-trivial as it requires implementing the detection of intersections between all pairs of (line,quad,cube,arc), where especially cube-cube, quad-arc, and cube-arc are notoriously difficult.
 
-## Resulting paths
+## Result
 The resulting paths have the following characteristics:
 - Paths are counter clockwise oriented when filling, and clockwise oriented for holes
 - Paths are split into the smallest subpaths possible, that is it will split into subpaths when touching in one point
@@ -20,7 +20,9 @@ This ensures that the resulting path is "simple" and while drawing is independen
 Many numerical stability issues have been fixed, but it remains a problem. It is suggested to use `Path.Gridsnap` to snap all endpoints to a fine grid. This is somewhat equivalent to using fixed-precision decimal numbers with a certain precision.
 
 ## Performance
+A quick test comparing to the previous (buggy) naive implementation shows that, with a combined segment count of 512 of both paths, an `Path.And` operation takes 16ms instead of 300ms. That an almost 20x improvement of speed. But more importantly, the new implementation scale as `O(n log n)` instead of `O(n^2)`, which ensure good performance even for very huge paths.
 
+It is recommended that for huge paths, where the final representation determines a required precision much lower than given by the path (eg. for geographical paths), to use `Path.Decimate` to collapse most of the segments without loss of detail in the final representation (eg. a raster image).
 
 ## Examples
 [![Path boolean operators](https://raw.githubusercontent.com/tdewolff/canvas/master/resources/docs/boolean/boolean.png)](https://raw.githubusercontent.com/tdewolff/canvas/master/resources/docs/boolean/boolean.png)
