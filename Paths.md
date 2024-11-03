@@ -50,11 +50,6 @@ SplitAt(ts ...float64) []*Path
 Reverse() *Path
 ```
 
-## Boolean operations
-The AND, OR, XOR, and NOT boolean operations are supported.
-
-[![Path boolean operators](https://raw.githubusercontent.com/tdewolff/canvas/master/resources/docs/boolean/boolean.png)](https://raw.githubusercontent.com/tdewolff/canvas/master/resources/docs/boolean/boolean.png)
-
 ## Implementation
 | Command | Flatten | Stroke | Length | SplitAt |
 | ------- | ------- | ------ | ------ | ------- |
