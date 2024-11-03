@@ -11,6 +11,7 @@ This is the canvas user guide, a collection of resources that documents the vari
 - Paint
   - [Colors & Gradients](https://github.com/tdewolff/canvas/wiki/Colors-&-Gradients)
   - [Patterns](https://github.com/tdewolff/canvas/wiki/Patterns)
+- [Boolean operations](https://github.com/tdewolff/canvas/wiki/Boolean-operations)
 
 ### Other
 - [Build Tags](https://github.com/tdewolff/canvas/wiki/Build-Tags)
