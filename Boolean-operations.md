@@ -7,6 +7,7 @@ Path boolean operations are supported using a modified Bentley-Ottmann algorithm
 
 For now, the implementation only supports flattened paths (it will flatten automatically) but in a future it will support for paths with circular/elliptical arcs. Supporting Béziers is non-trivial as it requires implementing the detection of intersections between all pairs of (line,quad,cube,arc), where especially cube-cube, quad-arc, and cube-arc are notoriously difficult.
 
+## Resulting paths
 The resulting paths have the following characteristics:
 - Paths are counter clockwise oriented when filling, and clockwise oriented for holes
 - Paths are split into the smallest subpaths possible, that is it will split into subpaths when touching in one point
@@ -15,10 +16,14 @@ The resulting paths have the following characteristics:
 
 This ensures that the resulting path is "simple" and while drawing is independent of the a NonZero or EvenOdd fill rule.
 
+## Numerical stability
+Many numerical stability issues have been fixed, but it remains a problem. It is suggested to use `Path.Gridsnap` to snap all endpoints to a fine grid. This is somewhat equivalent to using fixed-precision decimal numbers with a certain precision.
+
+## Performance
+
+
 ## Examples
 [![Path boolean operators](https://raw.githubusercontent.com/tdewolff/canvas/master/resources/docs/boolean/boolean.png)](https://raw.githubusercontent.com/tdewolff/canvas/master/resources/docs/boolean/boolean.png)
-
-[![Path boolean operators](https://raw.githubusercontent.com/tdewolff/canvas/master/resources/boolean/boolean.png)](https://raw.githubusercontent.com/tdewolff/canvas/master/resources/boolean/boolean.png)
 
 ## Implemented intersection tests
 | Command | LineTo | QuadTo | CubeTo | ArcTo |
