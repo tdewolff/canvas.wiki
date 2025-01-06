@@ -39,4 +39,5 @@ Numerical stability is guaranteed using Hobby's [2] algorithm.
 | ArcTo   |        |        |        | yes   |
 
 [1] F. Martínez, et al., "A simple algorithm for Boolean operations on polygons", Advances in Engineering Software 64 (2013), p. 11–19, http://dx.doi.org/10.1016/j.advengsoft.2013.04.004
+
 [2] J.D. Hobby, "Practical segment intersection with ﬁnite precision output", Computational Geometry (1997), https://doi.org/10.1016/S0925-7721%2899%2900021-8
