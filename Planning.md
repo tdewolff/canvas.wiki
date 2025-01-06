@@ -19,11 +19,11 @@ Features that are planned to be implemented in the future, with important issues
 
 ### Paths
 
-* **Avoid overlapping paths when offsetting in corners**
+* ~~**Avoid overlapping paths when offsetting in corners**~~
 * Get position and derivative/normal at length L along the path
-* Simplify polygons using the Ramer-Douglas-Peucker algorithm
+* ~~Simplify polygons using the Ramer-Douglas-Peucker algorithm~~
 * Intersection function between line, Bézier and ellipse and between themselves (for path merge, overlap/mask, clipping, etc.)
-* Implement Bentley-Ottmann algorithm to find all line intersections (clipping)
+* ~~Implement Bentley-Ottmann algorithm to find all line intersections (clipping)~~
 * Support fill gradients and patterns (WIP: can fill gradients and hatch patterns, working on more complex patterns)
 * Load in PDF, SVG and EPS and turn to paths/text (WIP: can parse and load SVG as Canvas)
 
