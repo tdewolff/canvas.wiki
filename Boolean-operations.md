@@ -19,6 +19,7 @@ The resulting paths have the following characteristics:
 - Paths are split into the smallest contours possible.
 - Paths have no self-intersections and do not overlap.
 - Paths are X-monotone (ie. segment endpoints are always at a minimum/maximum along X).
+- If the subject path is open, it does not include overlapping segments with the clipping path.
 
 This ensures that the resulting path is "simple" and while drawing is independent of the a NonZero or EvenOdd fill rule.
 
