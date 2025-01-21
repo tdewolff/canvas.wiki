@@ -8,8 +8,8 @@ Path boolean operations are supported using a modified Bentley-Ottmann algorithm
 - Points may be crossed any number of times.
 - Segments may be vertical.
 - Clipping path is implicitly closed (it makes no sense if it's an open path).
-- Subject path is currently implicitly closed, but it is WIP to support open paths.
-- Paths are currently flattened, but supporting Bézier or elliptical arcs is a WIP.
+- Subject path may be either open or closed.
+- Paths are currently flattened, but supporting Bézier or elliptical arcs is a WIP (not anytime soon).
 
 Supporting Béziers is non-trivial as it requires implementing the detection of intersections between all pairs of (line,quad,cube,arc), where especially cube-cube, quad-arc, and cube-arc are notoriously difficult.
 
