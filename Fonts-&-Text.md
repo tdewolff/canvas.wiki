@@ -32,7 +32,7 @@ to write the text to the left on (10,10) you can use `canvas.Right`.
 We can draw a text box to a context for a given font face, a text string, the width and height of the box, the horizontal and vertical alignment of the text, the indentation of the first line, and the line stretch factor by using `NewTextBox`:
 
 ```go
-ctx.DrawText(10, 10, canvas.NewTextBox(face, "Lorem ipsum", 100, 80, canvas.Left, canvas.Top, 0.0, 0.0, canvas.KnuthLinebreaker{}))
+ctx.DrawText(10, 10, canvas.NewTextBox(face, "Lorem ipsum", 100, 80, canvas.Left, canvas.Top, nil))
 ```
 
 If the horizontal alignment is set to `canvas.Justify`, the text is justified using Donald Knuth's line breaking algorithm. The various combinations of those settings can be observed in the following image.
@@ -55,13 +55,22 @@ rt.WriteString("ipsum")
 //   width=100, height=80
 //   halign=Left, valign=Right
 //   indent=0.0, lineStretch=0.0
-text := rt.ToText(100, 80, canvas.Left, canvas.Right, 0.0, 0.0, canvas.KnuthLinebreaker{})
+text := rt.ToText(100, 80, canvas.Left, canvas.Right, nil)
 
 // Draw at (10,90) as top-left corner
 ctx.DrawText(10, 90, text)
 ```
 
-The Knuth line breaking algorithm uses Donald Knuth's algorithm for breaking lines at aesthetically pleasing breakpoints. If you need speed instead, use the `GreedyLinebreaker` algorithm which runs in linear time and breaks without looking ahead.
+The Knuth line breaking algorithm uses Donald Knuth's algorithm for breaking lines at aesthetically pleasing breakpoints. If you need speed instead, use the `GreedyLinebreaker` algorithm which runs in linear time and breaks without looking ahead. You can set the line breaking algorithm and other options using the final parameter to `NewTextBox` and to `RichText.ToText`:
+
+```go
+rt.ToText(..., &canvas.TextOptions{
+    Indent: 0.0,
+    PunctuationInMargins: false,
+    LineStretch: 0.0,
+    Linebreaker: canvas.KnuthLinebreaker{},
+})
+```
 
 ### Images, paths, and formulas between text
 You can embed images and paths within a text object. Actually, you can embed another `Canvas` which may contains any number of paths, images, or even other text objects.
