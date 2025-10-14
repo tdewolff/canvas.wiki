@@ -21,7 +21,7 @@ The resulting paths have the following characteristics:
 - Paths are X-monotone (ie. segment endpoints are always at a minimum/maximum along X).
 - If the subject path is open, it does not include overlapping segments with the clipping path.
 
-This ensures that the resulting path is "simple" and while drawing is independent of the a NonZero or EvenOdd fill rule.
+This ensures that the resulting path is "simple" and drawing is independent of the fill rule.
 
 ## Performance & numerical stability
 Performance is really good at `O((n+k) log n)`, with `n` the number of segments and `k` the number of intersections. However, for handling huge paths it is recommended that you clip the path first using `Path.Clip` to the area of interest. When the final representation has a precision much lower than the path (eg. for geographical paths), it is recommended to simplify the path using `Path.SimplifyVisvalingamWhyatt` to collapse most of the segments without loss of detail in the final representation (eg. a raster image).
