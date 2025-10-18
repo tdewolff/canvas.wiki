@@ -17,3 +17,6 @@ p.Overlaps(q)
 p.Contains(q) // implies that paths overlap
 p.Intersections(q) // return list of intersections
 ```
+
+## Examples
+[![Path spatial relations](https://raw.githubusercontent.com/tdewolff/canvas/master/resources/docs/relation/relation.png)](https://raw.githubusercontent.com/tdewolff/canvas/master/resources/docs/relation/relation.png)
