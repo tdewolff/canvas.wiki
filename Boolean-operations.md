@@ -14,12 +14,13 @@ Path boolean operations are supported using a modified Bentley-Ottmann algorithm
 Supporting Béziers is non-trivial as it requires implementing the detection of intersections between all pairs of (line,quad,cube,arc), where especially cube-cube, quad-arc, and cube-arc are notoriously difficult.
 
 ```go
-p.Settle()
 p.And(q) // intersection
 p.Or(q)  // union
 p.Xor(q) // exclusion
 p.Not(q) // difference or subtraction
 p.Div(q) // division
+
+p.Settle() // make simple: remove self-intersections and self-overlap, remove overlapping segments, orient filling CCW and holes CW
 ```
 
 ## Result
