@@ -20,7 +20,12 @@ p.Xor(q) // exclusion
 p.Not(q) // difference or subtraction
 p.Div(q) // division
 
-p.Settle() // make simple: remove self-intersections and self-overlap, remove overlapping segments, orient filling CCW and holes CW
+// Settle makes a path simple:
+// - remove self-intersections and self-overlap
+// - remove overlapping segments
+// - orient filling CCW and holes CW
+// - flattens the path (WIP to support Béziers and arcs)
+p.Settle() 
 ```
 
 ## Result
