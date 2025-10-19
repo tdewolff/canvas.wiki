@@ -47,7 +47,7 @@ Numerical stability is guaranteed using Hobby's [2] algorithm.
 [![Path boolean operators](https://raw.githubusercontent.com/tdewolff/canvas/master/resources/docs/boolean/boolean.png)](https://raw.githubusercontent.com/tdewolff/canvas/master/resources/docs/boolean/boolean.png)
 
 ### Chile
-The following example uses the `chile.And(europe)` operation of respectively 7519 and 26799 line segments, which takes about 70ms on my old CPU (i5-6300U).
+The following example uses the `chile.And(europe)` operation of respectively 17250 and 71141 line segments, which takes about 135ms on my old CPU (i5-6300U).
 
 [![Chile overlaying Europe](https://raw.githubusercontent.com/tdewolff/canvas/refs/heads/master/examples/chile/chile.png)](https://github.com/tdewolff/canvas/blob/master/examples/chile/chile.png)
 
