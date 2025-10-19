@@ -8,13 +8,14 @@ relation.Equals()
 relation.Touches()
 relation.Contains()
 relation.Within()
+relation.Covers()
+relation.CoveredBy()
 relation.Overlaps()
 
 // convenience functions based on Relate:
-p.Intersects(q) // paths touch or overlap
-p.Touches(q) // boundaries touch but paths don't overlap
-p.Overlaps(q)
-p.Contains(q) // implies that paths overlap
+p.Touches(q)  // boundaries/interiors intersect (p may overlap or contain/within q)
+p.Overlaps(q) // interiors intersect (p may contain/within q)
+p.Contains(q) // no boundary/interior is exterior
 p.Intersections(q) // return list of intersections
 ```
 
